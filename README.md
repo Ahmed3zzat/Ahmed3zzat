@@ -1,6 +1,6 @@
 # 👋 Hey there, I'm Ahmed Ezzat!
 
-🚀 **Full Stack JavaScript Developer** | ⚛️ **React & Next.js** | 🟢 **Node.js & Express.js**
+🚀 **Full Stack Developer** | ⚛️ **React & Next.js** | 🟢 **Node.js & Express.js**
 
 I’m a Computer Science graduate passionate about building modern, scalable, and user-focused web applications. I enjoy working across the full development lifecycle, from crafting interactive frontend experiences to developing robust backend systems and RESTful APIs.
 
